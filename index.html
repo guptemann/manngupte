@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mann Gupte – Frontend Developer, Student & Car Enthusiast from Indore" />
+  <meta name="keywords" content="Mann Gupte, Frontend Developer, Portfolio, Web Development, Indore" />
+  <title>Mann Gupte | Portfolio</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-theme="dark">
+
+  <!-- ===== LOADING SCREEN ===== -->
+  <div id="loader">
+    <div class="loader-content">
+      <div class="loader-logo">MG</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <span class="loader-text">Initializing…</span>
+    </div>
+  </div>
+
+  <!-- ===== CURSOR ===== -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">Mann<span>.</span>Gupte</a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#interests" class="nav-link">Interests</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Dark / Light toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fa-solid fa-sun" id="themeIcon"></i>
+        </button>
+        <!-- Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero">
+    <!-- Animated background blobs -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <!-- Particle canvas -->
+    <canvas id="particleCanvas"></canvas>
+
+    <div class="hero-content reveal">
+      <div class="hero-tag"><span class="dot"></span>Available for projects</div>
+      <h1 class="hero-title">Hi, I'm<br/><span class="gradient-text">Mann Gupte</span></h1>
+      <div class="hero-typing">
+        <span class="typing-prefix">I'm a&nbsp;</span>
+        <span class="typing-text" id="typingText"></span>
+        <span class="typing-cursor">|</span>
+      </div>
+      <p class="hero-desc">
+        A 17-year-old passionate <strong>web developer</strong> from Indore, building slick digital experiences while chasing fast cars and esports wins.
+      </p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary"><i class="fa-solid fa-rocket"></i> View Projects</a>
+        <a href="#contact"  class="btn btn-outline"><i class="fa-solid fa-envelope"></i> Contact Me</a>
+        <a href="#"         class="btn btn-ghost"  download><i class="fa-solid fa-download"></i> Resume</a>
+      </div>
+      <div class="hero-socials">
+        <a href="#" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-badge reveal-right">
+      <div class="badge-card glass">
+        <div class="badge-icon"><i class="fa-solid fa-code"></i></div>
+        <div>
+          <strong>Web Developer</strong>
+          <span>HTML · CSS · JS</span>
+        </div>
+      </div>
+      <div class="badge-card glass">
+        <div class="badge-icon"><i class="fa-solid fa-car"></i></div>
+        <div>
+          <strong>Car Enthusiast</strong>
+          <span>Speed & Machines</span>
+        </div>
+      </div>
+      <div class="badge-card glass">
+        <div class="badge-icon"><i class="fa-solid fa-gamepad"></i></div>
+        <div>
+          <strong>Esports Player</strong>
+          <span>Competitive Gaming</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">About Me</span>
+        <h2>Who Is <span class="gradient-text">Mann?</span></h2>
+      </div>
+
+      <div class="about-grid">
+        <!-- Profile card -->
+        <div class="about-visual reveal">
+          <div class="profile-frame">
+            <div class="profile-placeholder">
+              <span>MG</span>
+              <div class="profile-glow"></div>
+            </div>
+            <div class="profile-badge glass"><i class="fa-solid fa-location-dot"></i> Indore, MP</div>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card glass">
+              <strong>17</strong><span>Years Old</span>
+            </div>
+            <div class="stat-card glass">
+              <strong>5+</strong><span>Projects</span>
+            </div>
+            <div class="stat-card glass">
+              <strong>6</strong><span>Skills</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- About text -->
+        <div class="about-text reveal">
+          <p>Hey! I'm <strong>Mann Gupte</strong>, a 17-year-old student at <em>Shri Gujarati Samaj School, Indore</em>, currently pursuing my 12th grade. I discovered web development not long ago and fell completely in love with the craft of turning ideas into interactive digital experiences.</p>
+          <p>When I'm not writing code, you'll find me deep in car specs, racing stats, or competing in esports tournaments. Technology, speed, and strategy — that's what drives me.</p>
+
+          <!-- Education timeline -->
+          <div class="timeline">
+            <h3 class="timeline-title">Education</h3>
+            <div class="timeline-item">
+              <div class="tl-dot"></div>
+              <div class="tl-content glass">
+                <span class="tl-year">2023 – Present</span>
+                <strong>12th Grade (Science)</strong>
+                <p>Shri Gujarati Samaj School, Indore</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="tl-dot"></div>
+              <div class="tl-content glass">
+                <span class="tl-year">2021 – 2023</span>
+                <strong>10th Grade</strong>
+                <p>Shri Gujarati Samaj School, Indore</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Achievements -->
+          <div class="achievements">
+            <h3>Achievements</h3>
+            <div class="ach-list">
+              <div class="ach-item glass"><i class="fa-solid fa-trophy"></i> Built first full website at 16</div>
+              <div class="ach-item glass"><i class="fa-solid fa-gamepad"></i> Top 5% Esports ranking</div>
+              <div class="ach-item glass"><i class="fa-solid fa-star"></i> School Tech Club member</div>
+              <div class="ach-item glass"><i class="fa-solid fa-code"></i> Self-taught Frontend Dev</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">My Toolkit</span>
+        <h2>Skills &amp; <span class="gradient-text">Expertise</span></h2>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Skill cards -->
+        <div class="skill-card glass reveal" data-skill="HTML5" data-pct="90">
+          <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
+          <h3>HTML5</h3>
+          <p>Semantic markup &amp; accessibility-first structure</p>
+          <div class="skill-bar"><div class="skill-fill" data-pct="90"></div></div>
+          <span class="skill-pct">90%</span>
+        </div>
+
+        <div class="skill-card glass reveal" data-skill="CSS3" data-pct="85">
+          <div class="skill-icon"><i class="fa-brands fa-css3-alt"></i></div>
+          <h3>CSS3</h3>
+          <p>Modern layouts, animations &amp; glassmorphism</p>
+          <div class="skill-bar"><div class="skill-fill" data-pct="85"></div></div>
+          <span class="skill-pct">85%</span>
+        </div>
+
+        <div class="skill-card glass reveal" data-skill="JS" data-pct="75">
+          <div class="skill-icon"><i class="fa-brands fa-js"></i></div>
+          <h3>JavaScript</h3>
+          <p>DOM manipulation, events &amp; async logic</p>
+          <div class="skill-bar"><div class="skill-fill" data-pct="75"></div></div>
+          <span class="skill-pct">75%</span>
+        </div>
+
+        <div class="skill-card glass reveal" data-skill="Responsive" data-pct="88">
+          <div class="skill-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+          <h3>Responsive Design</h3>
+          <p>Fluid grids, breakpoints &amp; mobile-first</p>
+          <div class="skill-bar"><div class="skill-fill" data-pct="88"></div></div>
+          <span class="skill-pct">88%</span>
+        </div>
+
+        <div class="skill-card glass reveal" data-skill="UI/UX" data-pct="70">
+          <div class="skill-icon"><i class="fa-solid fa-pen-nib"></i></div>
+          <h3>UI/UX Basics</h3>
+          <p>Wireframing, color theory &amp; user flows</p>
+          <div class="skill-bar"><div class="skill-fill" data-pct="70"></div></div>
+          <span class="skill-pct">70%</span>
+        </div>
+
+        <div class="skill-card glass reveal" data-skill="Git" data-pct="72">
+          <div class="skill-icon"><i class="fa-brands fa-git-alt"></i></div>
+          <h3>Git &amp; GitHub</h3>
+          <p>Version control, commits &amp; collaboration</p>
+          <div class="skill-bar"><div class="skill-fill" data-pct="72"></div></div>
+          <span class="skill-pct">72%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Portfolio</span>
+        <h2>Featured <span class="gradient-text">Projects</span></h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <div class="project-card glass reveal">
+          <div class="project-img" style="background: linear-gradient(135deg,#ff4444,#ff8800);">
+            <i class="fa-solid fa-car-side project-bg-icon"></i>
+            <span class="project-label">Featured</span>
+          </div>
+          <div class="project-body">
+            <h3>Car Showcase Website</h3>
+            <p>An interactive showcase for exotic and sports cars, featuring specs, galleries, and a slick filterable grid.</p>
+            <div class="project-tech">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn-sm btn-outline"><i class="fa-brands fa-github"></i> Code</a>
+              <a href="#" class="btn-sm btn-primary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass reveal">
+          <div class="project-img" style="background: linear-gradient(135deg,#7b2ff7,#f107a3);">
+            <i class="fa-solid fa-gamepad project-bg-icon"></i>
+          </div>
+          <div class="project-body">
+            <h3>Esports Tournament Site</h3>
+            <p>A tournament platform with bracket management, team registration, and live score updates.</p>
+            <div class="project-tech">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn-sm btn-outline"><i class="fa-brands fa-github"></i> Code</a>
+              <a href="#" class="btn-sm btn-primary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass reveal">
+          <div class="project-img" style="background: linear-gradient(135deg,#00c6ff,#0072ff);">
+            <i class="fa-solid fa-cloud-sun project-bg-icon"></i>
+          </div>
+          <div class="project-body">
+            <h3>Weather App</h3>
+            <p>Real-time weather data from OpenWeather API with animated icons, 5-day forecast, and location search.</p>
+            <div class="project-tech">
+              <span>HTML</span><span>CSS</span><span>JS</span><span>API</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn-sm btn-outline"><i class="fa-brands fa-github"></i> Code</a>
+              <a href="#" class="btn-sm btn-primary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass reveal">
+          <div class="project-img" style="background: linear-gradient(135deg,#0f9b58,#00b09b);">
+            <i class="fa-solid fa-blog project-bg-icon"></i>
+          </div>
+          <div class="project-body">
+            <h3>Personal Blog</h3>
+            <p>A clean, minimalist blog to share thoughts on tech, cars, and gaming — built from scratch.</p>
+            <div class="project-tech">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn-sm btn-outline"><i class="fa-brands fa-github"></i> Code</a>
+              <a href="#" class="btn-sm btn-primary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass reveal">
+          <div class="project-img" style="background: linear-gradient(135deg,#f7971e,#ffd200);">
+            <i class="fa-solid fa-user project-bg-icon"></i>
+          </div>
+          <div class="project-body">
+            <h3>Portfolio Website</h3>
+            <p>This very site — designed and coded by Mann Gupte with glassmorphism, particles, and smooth animations.</p>
+            <div class="project-tech">
+              <span>HTML</span><span>CSS</span><span>JS</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn-sm btn-outline"><i class="fa-brands fa-github"></i> Code</a>
+              <a href="#" class="btn-sm btn-primary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INTERESTS ===== -->
+  <section id="interests" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Passions</span>
+        <h2>What I <span class="gradient-text">Love</span></h2>
+      </div>
+
+      <div class="interests-grid">
+        <div class="interest-card glass reveal">
+          <div class="interest-icon" style="--c1:#ff4444;--c2:#ff8800;"><i class="fa-solid fa-car-side"></i></div>
+          <h3>Cars</h3>
+          <p>From F1 engineering to JDM legends — speed and mechanical art fascinate me endlessly.</p>
+        </div>
+        <div class="interest-card glass reveal">
+          <div class="interest-icon" style="--c1:#7b2ff7;--c2:#f107a3;"><i class="fa-solid fa-trophy"></i></div>
+          <h3>Esports</h3>
+          <p>Competitive gaming is my arena. Strategy, reflexes, and teamwork — I'm always improving.</p>
+        </div>
+        <div class="interest-card glass reveal">
+          <div class="interest-icon" style="--c1:#00c6ff;--c2:#0072ff;"><i class="fa-solid fa-gamepad"></i></div>
+          <h3>Gaming</h3>
+          <p>Games are interactive art. I love exploring worlds, stories, and mechanics across genres.</p>
+        </div>
+        <div class="interest-card glass reveal">
+          <div class="interest-icon" style="--c1:#0f9b58;--c2:#00b09b;"><i class="fa-solid fa-microchip"></i></div>
+          <h3>Technology</h3>
+          <p>AI, hardware, gadgets — I stay on the cutting edge and love understanding how things work.</p>
+        </div>
+        <div class="interest-card glass reveal">
+          <div class="interest-icon" style="--c1:#f7971e;--c2:#ffd200;"><i class="fa-solid fa-code"></i></div>
+          <h3>Coding</h3>
+          <p>Writing code feels like casting spells. I love the power to build anything from nothing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Get In Touch</span>
+        <h2>Let's <span class="gradient-text">Connect</span></h2>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Info -->
+        <div class="contact-info reveal">
+          <p class="contact-intro">Have a project idea, want to collaborate, or just say hi? I'd love to hear from you!</p>
+
+          <div class="contact-items">
+            <div class="contact-item glass">
+              <div class="ci-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <span>Email</span>
+                <a href="mailto:guptemann@gmail.com">guptemann@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item glass">
+              <div class="ci-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <span>Phone</span>
+                <a href="tel:+918827838453">+91 88278 38453</a>
+              </div>
+            </div>
+            <div class="contact-item glass">
+              <div class="ci-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <span>Address</span>
+                <p>DLF Garden City Phase 2, Indore, MP</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-socials">
+            <a href="#" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="contact-form-wrap glass reveal">
+          <form id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">Name</label>
+                <input type="text" id="fname" name="name" placeholder="Your Name" required />
+              </div>
+              <div class="form-group">
+                <label for="femail">Email</label>
+                <input type="email" id="femail" name="email" placeholder="your@email.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="fsubject">Subject</label>
+              <input type="text" id="fsubject" name="subject" placeholder="What's this about?" />
+            </div>
+            <div class="form-group">
+              <label for="fmsg">Message</label>
+              <textarea id="fmsg" name="message" rows="5" placeholder="Tell me about your project…" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+            <div class="form-success" id="formSuccess">
+              <i class="fa-solid fa-circle-check"></i> Message sent! I'll reply soon.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo">Mann<span>.</span>Gupte</div>
+          <p>Crafting fast, beautiful web experiences from Indore, India.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Interests</h4>
+          <ul>
+            <li><a href="#interests">Cars</a></li>
+            <li><a href="#interests">Esports</a></li>
+            <li><a href="#interests">Technology</a></li>
+            <li><a href="#interests">Coding</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Mann Gupte. Designed &amp; built with <i class="fa-solid fa-heart" style="color:var(--accent)"></i></p>
+        <a href="#hero" class="back-top" id="backTop" aria-label="Back to top">
+          <i class="fa-solid fa-arrow-up"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
